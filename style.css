@@ -1,0 +1,20 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 40px;
+    background-color: bisque;
+}
+input{
+    padding: 8px;
+    width: 200px;
+}
+button{
+    padding: 8px 15px;
+    background-color: orangered;
+    color:white;
+}
+li{
+    margin: 8px;
+    font-size: 20px;
+
+}
